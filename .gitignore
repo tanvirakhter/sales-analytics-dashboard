@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# Data / outputs
+outputs/
+*.csv
+*.xlsx
+
+# Mac
+.DS_Store
